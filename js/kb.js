@@ -15,6 +15,7 @@ window.RESUME_KB = {
   anchors: {
     "#top": "Top of page",
     "#impact": "Impact metrics",
+    "#ai": "AI, shipped",
     "#strengths": "Signature strengths",
     "#supply-chain": "Supply chain, end to end",
     "#progression": "Career progression",
@@ -28,8 +29,22 @@ window.RESUME_KB = {
 
   /* Map query-token variants to canonical tags used in facts. */
   synonyms: {
-    llm: "ai", genai: "ai", ml: "ai", chatgpt: "gpt", gpts: "gpt", intelligence: "ai",
+    llm: "ai", llms: "ai", genai: "ai", ml: "ai", chatgpt: "gpt", gpts: "gpt", intelligence: "ai",
     copilot: "ai", agents: "agent", agentic: "agent", bots: "agent", bot: "agent",
+    protocol: "mcp", harness: "mcp", harnesses: "mcp", mcps: "mcp",
+    chatbot: "prism", conversational: "prism", assistant: "prism", chat: "prism",
+    specs: "spec", specification: "spec", specifications: "spec", authoring: "spec",
+    graph: "spec", loop: "spec", resident: "spec", codebase: "spec",
+    journey: "journeyplanner", planner: "journeyplanner", dispatcher: "journeyplanner",
+    dispatch: "journeyplanner", predictive: "journeyplanner", prediction: "journeyplanner",
+    driver: "journeyplanner", drivers: "journeyplanner",
+    nl: "naturallanguage", natural: "naturallanguage", language: "naturallanguage",
+    smartviews: "naturallanguage", "self-service": "naturallanguage",
+    challenge: "innovation", hackathon: "innovation", finalist: "innovation",
+    reimagination: "innovation", poc: "innovation", prototype: "innovation",
+    governance: "oversight", guardrails: "oversight", human: "oversight",
+    oversight: "oversight", responsible: "oversight", accountable: "oversight",
+    productivity: "aiproductivity",
     dubai: "uae", emirates: "uae", relocate: "relocation", relocating: "relocation",
     abroad: "relocation", move: "relocation", moving: "relocation",
     university: "education", college: "education", degree: "education", mba: "education",
@@ -86,7 +101,7 @@ window.RESUME_KB = {
       text: "Since Sep 2021 he is Product Owner of BisTrack Web at Epicor — the cloud SaaS successor to BisTrack, Epicor's distribution ERP for wholesale distribution & building materials, whose legacy product still serves 1,300+ customers. He leads the web product, owning its vision, roadmap and 1,400+ user-story backlog and prioritizing the legacy on-prem → cloud SaaS migration with C-suite/VP stakeholders across Product, Engineering and Sales — and the web product is now live at 50+ branches across 20+ customers. He also delivers enhancements to the legacy BisTrack product in parallel, so the 1,300+ customers still on it keep improving while the migration runs." },
 
     { id: "api-platform", tags: ["api", "achievement", "flagship", "epicor", "agent", "ai"], anchor: "#experience",
-      text: "Flagship: he leads design → specification → delivery of BisTrack's API platform — ~6,000 endpoints across 1,000 API groups — exposing the full ERP for integrations, partner extensibility and composable / headless ERP. He built an AI agent that automates endpoint analysis and specification authoring, compressing the design cycle for a platform of this scale. The platform is in controlled release, with a pilot customer already seeing success." },
+      text: "Flagship: he leads design → specification → delivery of BisTrack's API platform — ~6,000 endpoints across 1,000 API groups — exposing the full ERP for integrations, partner extensibility and composable / headless ERP. He built code-resident AI agents — designed with graph-engineering and loop-engineering patterns — that analyze endpoints and author developer-ready specifications, compressing the design cycle for a platform of this scale rather than cutting its scope: ~2 days to ~2 hours per spec, 15–20 a week, behind a human review gate he defined. The platform is in controlled release, with a pilot customer already seeing success, and it is also the foundation the MCP server and Prism are built on." },
 
     { id: "team", tags: ["team", "epicor", "hiring", "mentoring", "design"], anchor: "#experience",
       text: "At Epicor he directs a cross-functional squad of 10–20 engineers through sprint planning, backlog refinement and release ceremonies — and he built the team that carried the web migration itself: a group of business analysts and a designer who moved legacy features onto the new Web UX, whom he trained to analyze and implement new requirements on their own." },
@@ -94,8 +109,26 @@ window.RESUME_KB = {
     { id: "epicor-metrics", tags: ["impact", "epicor", "order", "achievement"], anchor: "#impact",
       text: "At Epicor he improved order creation time by ~7% and advanced journey planning by 4%, addressing top customer pain points." },
 
-    { id: "ai-tools", tags: ["ai", "gpt", "agent", "automation", "tools"], anchor: "#experience",
-      text: "He built and championed Custom GPTs and Copilot Studio agents that automate backlog-grooming support, release-note drafting and internal knowledge management — plus an AI agent that automates API endpoint analysis and specification authoring." },
+    { id: "ai-overview", tags: ["ai", "agent", "overview", "shipped", "builds"], anchor: "#ai",
+      text: "Four AI builds are live or in flight at Epicor right now: (1) an MCP platform over the headless ERP APIs, powering Prism — BisTrack Web's native conversational AI interface, in build and pilot; (2) code-resident AI agents that author API endpoint specifications, cutting that work from ~2 days to ~2 hours and producing 15–20 specs a week; (3) Journey Planner AI, a customer-facing feature that flags orders at risk of delay and suggests the vehicle and journey, which helped one customer lift on-time delivery by 17%; (4) a top-finalist idea from Epicor's AI Reimagination Challenge letting customers build smart views and dashboards in natural language, now being introduced in production." },
+
+    { id: "mcp-prism", tags: ["ai", "mcp", "prism", "platform", "api", "epicor", "agent"], anchor: "#ai",
+      text: "AI platform: he is building an MCP server on the headless BisTrack APIs — the ERP exposed through ~6,000 REST endpoints, then through Model Context Protocol — so AI harnesses can drive the ERP as tools rather than through bespoke per-feature integration. It powers Prism, BisTrack Web's native conversational AI interface, which is in build and pilot. There are no adoption or revenue figures yet, and he doesn't claim any; the deliberate architecture call is that the product's AI surface sits on the same platform partners integrate with, inheriting its contracts and governance." },
+
+    { id: "spec-agents", tags: ["ai", "agent", "spec", "api", "epicor", "impact", "aiproductivity"], anchor: "#ai",
+      text: "Spec agents: he built AI agents using graph-engineering and loop-engineering patterns that run inside the codebase, analyzing endpoints and producing developer-ready specifications — the working material engineers build from. Endpoint specification authoring went from ~2 days to ~2 hours, the agents now produce 15–20 specs a week, and engineers use them daily. Early output was poor, so he defined the quality bar, put a human review gate in front of delivery, and iterated the agents until the output cleared it." },
+
+    { id: "journey-planner-ai", tags: ["ai", "journeyplanner", "logistics", "epicor", "impact", "oversight", "product"], anchor: "#ai",
+      text: "Customer-facing AI: he owns the roadmap and backlog for Journey Planner AI, which flags orders at risk of delay and suggests the vehicle and journey to auto-assign, while the dispatcher keeps the final call — and for the BisTrack Delivery App drivers use for routes, stops, loads to deliver or pick up, and proof of delivery. The feature helped one customer lift on-time delivery by 17%." },
+
+    { id: "nl-dashboards", tags: ["ai", "naturallanguage", "innovation", "data", "epicor", "achievement"], anchor: "#ai",
+      text: "AI innovation: he led the idea behind one of the top finalist entries in Epicor's AI Reimagination Challenge — a proof of concept letting customers create their own smart views and dashboards by typing in natural language, instead of writing SQL or needing to understand the data model. The idea was selected and is being introduced in production; it's early, with no metrics yet." },
+
+    { id: "ai-governance", tags: ["ai", "oversight", "governance", "quality", "approach"], anchor: "#ai",
+      text: "On AI governance he is deliberate: a human review gate the spec agents' output has to clear before engineers build from it, a dispatcher who keeps the final call over the Journey Planner AI suggestion, and honest status labels — Prism in build and pilot, the natural-language dashboards being introduced, no invented adoption numbers. His position is that AI earns trust in enterprise software by being accountable, not by being autonomous." },
+
+    { id: "ai-tools", tags: ["ai", "gpt", "agent", "automation", "tools", "aiproductivity"], anchor: "#ai",
+      text: "Internal AI tooling: he built and championed Custom GPTs and Microsoft Copilot Studio agents for backlog-grooming support, release-note drafting and internal knowledge management — giving the product team back 8 hours a week. He treats adoption as a change-management problem before a model problem, which is why the tooling stuck." },
 
     { id: "epicor-categories", tags: ["epicor", "product", "category", "growth", "revenue"], anchor: "#experience",
       text: "He onboarded two new product categories post web-migration: appliances (to win new customers) and rolled goods (to grow revenue from existing distribution segments)." },
@@ -146,7 +179,7 @@ window.RESUME_KB = {
       text: "Product skills: strategy & vision, roadmapping, backlog ownership & prioritization, release / sprint planning, story mapping, OKRs, stakeholder management (C-suite / VP), product discovery, requirements decomposition, acceptance criteria." },
 
     { id: "skills-ai", tags: ["skills", "ai", "gpt", "agent", "prompt"], anchor: "#skills",
-      text: "AI & automation skills: Custom GPTs, Microsoft Copilot Studio (autonomous agents), agentic AI, prompt engineering, AI adoption & change management, data-driven product management." },
+      text: "AI & automation skills: AI product management, agentic AI and agent design, graph-engineering and loop-engineering patterns, code-resident agents for specification authoring, MCP / Model Context Protocol servers, AI-harness integration, conversational AI, natural language to analytics, customer-facing AI features, human-in-the-loop and review gates, AI evaluation and quality bars, Custom GPTs, Microsoft Copilot Studio (autonomous agents), prompt engineering, generative AI, AI adoption & change management, data-driven product management." },
 
     { id: "skills-agile", tags: ["skills", "agile", "tools"], anchor: "#skills",
       text: "Agile & delivery: Scrum, SAFe, Kanban — with Jira, Confluence, Aha! and Kendis." },
@@ -161,7 +194,7 @@ window.RESUME_KB = {
       text: "Domain experience: B2B SaaS ERP, wholesale distribution, lumber & building materials, supply chain, logistics / last-mile / CEP, shipping & ports, transportation, retail & ecommerce, order management and BI — plus exposure to pharma & healthcare and automotive." },
 
     { id: "side-projects", tags: ["projects", "side", "builder", "github", "diplodash", "finance"], anchor: "#side-projects",
-      text: "Side projects: a Personal Finance Tracker app built from scratch (household income, expenses, savings goals and budgets — data model, taxonomy and reporting views defined end-to-end), and DiploDash — an open-source public-accountability dashboard tracking the Indian PM's foreign visits, diplomatic costs and outcomes (github.com/prabin-mishra/india-pm-foreign-visits-dashboard)." },
+      text: "Side projects: a Personal Finance Tracker app built from scratch (household income, expenses, savings goals and budgets — data model, taxonomy and reporting views defined end-to-end), and DiploDash — an open-source public-accountability dashboard tracking the Indian PM's foreign visits, diplomatic costs and outcomes (github.com/prabin-mishra/india-pm-foreign-visits-dashboard), which runs a daily autonomous improvement agent on GitHub Actions that opens pull requests for his review." },
 
     { id: "this-site", tags: ["projects", "website", "site", "chat", "ai"], anchor: "#side-projects",
       text: "This website is itself a proof of work: a static, no-backend résumé whose 'Ask my résumé' chat runs entirely in the browser over a structured knowledge base — no trackers, no cookies." },
@@ -170,7 +203,7 @@ window.RESUME_KB = {
       text: "He works directly with C-suite / VP stakeholders: roadmap prioritization at Epicor across Product, Engineering and Sales; roadmap reviews in Stockholm for a Nordic logistics enterprise; and Power BI training for a CFO / CXO leadership team." },
 
     { id: "strengths-summary", tags: ["strengths", "why", "value", "unique"], anchor: "#strengths",
-      text: "Three signature strengths: (1) enterprise B2B SaaS ERP depth — order-to-cash through inventory on a live cloud ERP; (2) end-to-end product ownership at scale — 1,400+ story backlog, squads of 10–20 engineers, platforms serving up to 10,000 daily users across 3 countries; (3) AI-forward operator — stacked AI/PM certifications plus real internal AI tooling built and adopted." },
+      text: "Three signature strengths: (1) enterprise B2B SaaS ERP depth — order-to-cash through inventory on a live cloud ERP; (2) end-to-end product ownership at scale — 1,400+ story backlog, squads of 10–20 engineers, platforms serving up to 10,000 daily users across 3 countries; (3) AI that ships rather than presents — an MCP platform and native AI chat on a live ERP, agents running inside a production codebase that author the specifications engineers build from, a customer-facing delivery-risk feature, and a top-finalist natural-language analytics idea going into production, each with a human gate designed in." },
 
     { id: "contact", tags: ["contact", "email", "linkedin", "github", "hire", "reach"], anchor: "#contact",
       text: "Email: prabinmishra87@gmail.com · LinkedIn: linkedin.com/in/prabinmishra · GitHub: github.com/prabin-mishra." },
@@ -183,7 +216,7 @@ window.RESUME_KB = {
      normalized question; `facts` are composed verbatim into the answer. */
   intents: [
     { id: "greeting", match: /^(hi|hey|hello|yo|namaste|good\s(morning|afternoon|evening))\b/,
-      lead: "Hi! Ask me anything about Prabin's experience — ERP, AI tooling, achievements, education, location. I answer only from the verified profile on this page.",
+      lead: "Hi! Ask me anything about Prabin's experience — ERP, the AI he has shipped, achievements, education, location. I answer only from the verified profile on this page.",
       facts: [] },
 
     { id: "who", match: /\b(who is|who's|about (him|prabin)|introduce|elevator|overview|profile|summary|background)\b/,
@@ -202,9 +235,29 @@ window.RESUME_KB = {
       lead: "Yes — enterprise ERP is his core depth.",
       facts: ["erp-depth", "current-role", "api-platform"] },
 
+    { id: "mcp-prism", match: /\b(mcp|model context protocol|prism|conversational ai|ai chat|chatbot|ai assistant|ai harness(es)?|tool calling|ai platform)\b/,
+      lead: "The AI platform is the piece he's building now:",
+      facts: ["mcp-prism", "api-platform"] },
+
+    { id: "spec-agents", match: /\b(spec(s|ification)?s? (agent|author|writ)\w*|agents? (in|inside) the codebase|code.?resident|graph.?engineer\w*|loop.?engineer\w*|how does he build agents|agent design|agent patterns)\b/,
+      lead: "The agents that write the specifications:",
+      facts: ["spec-agents", "ai-governance"] },
+
+    { id: "journey-planner-ai", match: /\b(journey planner|delivery app|delay risk|at.risk orders?|on.time delivery|dispatcher|predictive|customer.facing ai|ai feature)\b/,
+      lead: "His customer-facing AI feature:",
+      facts: ["journey-planner-ai", "ai-governance"] },
+
+    { id: "nl-dashboards", match: /\b(natural language|reimagination|innovation challenge|hackathon|finalist|smart views?|self.service analytics|text.to.sql|nl2sql)\b/,
+      lead: "",
+      facts: ["nl-dashboards"] },
+
+    { id: "ai-governance", match: /\b(ai governance|responsible ai|guardrails?|human.in.the.loop|human oversight|hallucinat\w*|ai risk|ai safety|ai ethics|how does he (govern|evaluate|test) ai|ai quality|ai evaluation)\b/,
+      lead: "",
+      facts: ["ai-governance", "spec-agents"] },
+
     { id: "ai", match: /\b(ai|artificial intelligence|gpts?|copilot|agents?|agentic|llms?|prompt|machine learning|genai|automation)\b/,
-      lead: "AI is his differentiator — built and adopted, not just certified:",
-      facts: ["ai-tools", "certs-ai", "this-site"] },
+      lead: "AI is his differentiator — four builds live or in flight, not a certification shelf:",
+      facts: ["ai-overview", "mcp-prism", "spec-agents"] },
 
     { id: "api", match: /\b(apis?|endpoints?|integrations?|headless|composable|platform work)\b/,
       lead: "The API platform is his flagship:",
@@ -267,7 +320,7 @@ window.RESUME_KB = {
 
     { id: "case-studies", match: /\b(case stud\w*|projects?|project work|portfolio|builds|shipped|what has he (built|shipped)|examples? of (his )?work)\b/,
       lead: "Five case studies, problem \u2192 action \u2192 outcome:",
-      facts: ["case-studies", "api-platform"] },
+      facts: ["case-studies", "api-platform", "ai-overview"] },
 
     { id: "projects", match: /\b(side projects?|diplodash|finance tracker|builder|hands.?on|outside work|personal projects?)\b/,
       lead: "He builds outside work hours too:",
@@ -275,7 +328,7 @@ window.RESUME_KB = {
 
     { id: "why-hire", match: /\b(why (should|hire)|strengths?|unique|differentiat\w*|stand out|value|good at|uvp|superpowers?)\b/,
       lead: "",
-      facts: ["strengths-summary", "ai-tools"] },
+      facts: ["strengths-summary", "ai-overview"] },
 
     { id: "resume-pdf", match: /\b(resume|cv|pdf|download|print)\b/,
       lead: "This page is the résumé — it's print-friendly if you need a paper copy (the timeline expands automatically in print). For a formal PDF, email him and he'll send one over.",
@@ -295,7 +348,7 @@ window.RESUME_KB = {
   ],
 
   responses: {
-    seed: "Hi — I'm the \"Ask my résumé\" assistant. I answer questions about Prabin using only the verified profile on this page — experience, achievements, AI tooling, education, location. Try a suggestion below, or ask your own.",
+    seed: "Hi — I'm the \"Ask my résumé\" assistant. I answer questions about Prabin using only the verified profile on this page — experience, achievements, the AI he has actually shipped, education, location. Try a suggestion below, or ask your own.",
     noAnswer: "That's outside what this profile covers, and I don't guess — I only answer from the verified facts on this page. For anything else, email Prabin at prabinmishra87@gmail.com — he replies fast."
   }
 };
